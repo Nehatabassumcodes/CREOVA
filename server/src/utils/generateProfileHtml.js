@@ -210,6 +210,6 @@ export function generateProfileHtml(profile = {}) {
   ${certificationsHtml}
   ${achievementsHtml}
   ${socialsHtml ? `<div style="margin-top:20px;">${socialsHtml}</div>` : ''}
-  <footer style="margin-top:22px;font-size:11px;color:${mutedText};">Generated via <strong>CREOVA</strong>${slug ? ` · /profile/${slug}` : ''}</footer>
+  <footer style="margin-top:22px;font-size:11px;color:${mutedText};">Generated via <strong>CREOVA</strong>${slug ? ` · /u/${slug}` : ''}</footer>
 </article>`;
 }
